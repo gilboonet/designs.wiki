@@ -54,6 +54,6 @@
 
 ***
 # TDY
-*[](https://github.com/gilboonet/designs/blob/master/2020/Tdy236_H20.pdf)
+*[236 facettes, hauteur 20 cm, 2 feuilles A4](https://github.com/gilboonet/designs/blob/master/2020/Tdy236_H20.pdf)
 
 ![](https://github.com/gilboonet/designs/blob/master/2020/img/tdyH29.jpg)
