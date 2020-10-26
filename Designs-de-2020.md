@@ -12,3 +12,9 @@
 ![](https://github.com/gilboonet/designs/blob/master/2020/img/bouledogueH15.jpg)
 
 ***
+# BOULEDOGUE ASSIS
+* [200 facettes, hauteur 18 cm, 2 feuilles A4](https://github.com/gilboonet/designs/blob/master/2020/Bouledogue_assis200_H18.svg)
+
+![](https://github.com/gilboonet/designs/blob/master/2020/img/bouledogueAssisH18.jpg)
+
+
